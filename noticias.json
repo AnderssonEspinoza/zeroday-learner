@@ -1,213 +1,243 @@
 [
   {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "source": "The Hacker News",
+    "lang": "en",
+    "date": "2026-12-05T17:28:53.000Z",
+    "description": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+    "category": "General"
+  },
+  {
     "id": "aHR0cHM6Ly9jdmVmZW",
-    "title": "CVE-2026-137415 - Tencent RapidJSON writer.h WriteString integer overflow",
-    "link": "https://cvefeed.io/vuln/detail/CVE-2026-137415",
+    "title": "CVE-2026-144993 - TOTOLINK CA1200-PoE Web Management upgrade.so setUpgradeFW os command injection",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144993",
     "source": "CVE Feed",
     "lang": "en",
-    "date": "2026-11-26T17:45:10.000Z",
-    "description": "CVE ID :CVE-2026-137415 Published : Nov. 26, 2026, 5:45 p.m. | 29 minutes ago Description :A security flaw has been discovered in Tencent RapidJSON up to 1.1.0. This affects the function Writer::WriteString in the library include/rapidjson/writer.h. Performing a manipulation of the argument length results in integer overflow. The attack may be initiated remotely. The patch is named 297637bc0a0f00dc504dbc1a47ebdaa577f8ae19. To fix this issue, it is recommended to deploy a patch. Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+    "date": "2026-12-05T16:45:19.000Z",
+    "description": "CVE ID :CVE-2026-144993 Published : 2026年12月5日 16:45 | 16 分钟 ago Description :A vulnerability was identified in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this vulnerability is the function setUpgradeFW in the library lib/cste_modules/upgrade.so of the component Web Management Interface. Such manipulation of the argument FileName leads to os command injection. The attack may be performed from remote. The exploit is publicly available and might be used. Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
     "category": "Vulnerabilidad"
   },
   {
-    "id": "aHR0cHM6Ly9oYWNrcm",
-    "title": "Facebook Ads for Fake Wallpapers Spread SYS010 Malware on Windows",
-    "link": "https://hackread.com/facebook-ads-fake-wallpapers-sys010-malware-windows/",
-    "source": "HackRead",
-    "lang": "en",
-    "date": "2026-11-26T17:09:09.000Z",
-    "description": "Fake animated wallpaper ads on Facebook are being used to spread malware that targets Meta business accounts, steals…",
-    "category": "Malware"
+    "id": "aHR0cHM6Ly93d3cuaW",
+    "title": "Boletín de vulnerabilidades",
+    "link": "https://www.incibe.es/node/710672",
+    "source": "INCIBE",
+    "lang": "es",
+    "date": "2026-12-05T05:00:01.000Z",
+    "description": "Boletín de vulnerabilidades Vulnerabilidades con productos recientemente documentados: No hay vulnerabilidades nuevas para los productos a los que está suscrito. Otras vulnerabilidades de los productos a los que usted está suscrito, y cuya información ha sido actualizada recientemente: Vulnerabilidad en Cisco NX-OS (CVE-2024-20289) Severidad: MEDIA Fecha de publicación: 28/08/2024 Fecha de última actualización: 04/12/2026 Vulnerabilidad en Cisco NX-OS (CVE-2024-20411) Severidad: MEDIA Fecha de publicación: 28/08/2024 Fecha de última actualización: 04/12/2026 Vulnerabilidad en Cisco NX-OS Software (CVE-2024-20446) Severidad: ALTA Fecha de publicación: 28/08/2024 Fecha de última actualización: 04/12/2026 Vulnerabilidad en Cisco NX-OS (CVE-2024-20397) Severidad: MEDIA Fecha de publicación: 04/12/2024 Fecha de última actualización: 04/12/2026 Vulnerabilidad en Cisco Nexus (CVE-2025-20111) Severidad: ALTA Fecha de publicación: 26/02/2025 Fecha de última actualización: 04/12/2026 Vulnerabilidad en Cisco Nexus (CVE-2025-20161) Severidad: MEDIA Fecha de publicación: 26/02/2025 Fecha de última actualización: 04/12/2026 Vulnerabilidad en Cisco IOS Software, Cisco IOS XE Software, Cisco NX-OS Software y Cisco Wireless LAN Controller (CVE-2025-20191) Severidad: ALTA Fecha de publicación: 07/05/2025 Fecha de última actualización: 04/12/2026 Vulnerabilidad en NVIDIA AIStore (CVE-2025-23260) Severidad: MEDIA Fecha de publicación: 24/06/2025 Fecha de última actualización: 04/12/2026 Vulnerabilidad en Cisco NX-OS (CVE-2025-20241) Severidad: ALTA Fecha de publicación: 27/08/2025 Fecha de última actualización: 04/12/2026 Vulnerabilidad en Protocol Independent Multicast Version 6 (CVE-2025-20262) Severidad: MEDIA Fecha de publicación: 27/08/2025 Fecha de última actualización: 04/12/2026 Vulnerabilidad en Cisco NX-OS (CVE-2025-20290) Severidad: MEDIA Fecha de publicación: 27/08/2025 Fecha de última actualización: 04/12/2026 Vulnerabilidad en Cisco NX-OS (CVE-2025-20292) Severidad: MEDIA Fecha de publicación: 27/08/2025 Fecha de última actualización: 04/12/2026 Vulnerabilidad en Red Hat (CVE-2026-78465) Severidad: ALTA Fecha de publicación: 24/08/2026 Fecha de última actualización: 04/12/2026 Sáb, 05/12/2026 - 06:00",
+    "category": "Vulnerabilidad"
   },
   {
     "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-    "link": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
+    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+    "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
     "source": "The Hacker News",
     "lang": "en",
-    "date": "2026-11-26T15:13:41.000Z",
-    "description": "The threat actors behind the PolinRider campaign have been observed planting a Python loader in GitHub repositories, as evidence emerges that the activity may have started as far back as February 2025. \"The loader hides in a small utils package or in conftest.py,\" SafeDep said in a report published this week. \"When Python imports the file, the loader reads the newest transaction that an",
-    "category": "Malware"
+    "date": "2026-12-05T11:17:01.000Z",
+    "description": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+    "category": "General"
   },
   {
     "id": "aHR0cHM6Ly9jdmVmZW",
-    "title": "CVE-2026-137414 - itsourcecode Event Management System view_event.php sql injection",
-    "link": "https://cvefeed.io/vuln/detail/CVE-2026-137414",
+    "title": "CVE-2026-144990 - TOTOLINK CA1200-PoE system.so NTPSyncWithHost os command injection",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144990",
     "source": "CVE Feed",
     "lang": "en",
-    "date": "2026-11-26T17:30:17.000Z",
-    "description": "CVE ID :CVE-2026-137414 Published : Nov. 26, 2026, 5:30 p.m. | 44 minutes ago Description :A vulnerability was identified in itsourcecode Event Management System 1.0. The impacted element is an unknown function of the file view_event.php. Such manipulation of the argument ID leads to sql injection. The attack can be launched remotely. The exploit is publicly available and might be used. Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+    "date": "2026-12-05T16:18:28.000Z",
+    "description": "CVE ID :CVE-2026-144990 Published : 2026年12月5日 16:18 | 43 分钟 ago Description :A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function NTPSyncWithHost in the library lib/cste_modules/system.so. The manipulation of the argument hostTime results in os command injection. The attack can be executed remotely. The exploit has been made public and could be used. Severity: 10.0 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+    "category": "Vulnerabilidad"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuaW",
+    "title": "Boletín de vulnerabilidades",
+    "link": "https://www.incibe.es/node/710425",
+    "source": "INCIBE",
+    "lang": "es",
+    "date": "2026-12-05T00:40:01.000Z",
+    "description": "Boletín de vulnerabilidades Vulnerabilidades con productos recientemente documentados: No hay vulnerabilidades nuevas para los productos a los que está suscrito. Otras vulnerabilidades de los productos a los que usted está suscrito, y cuya información ha sido actualizada recientemente: Vulnerabilidad en crypto/x509 de Go standard library (CVE-2026-32281) Severidad: ALTA Fecha de publicación: 08/04/2026 Fecha de última actualización: 04/12/2026 Vulnerabilidad en Múltiples productos de Red Hat (Hardened Images, Enterprise Linux 10 y otros) (CVE-2026-1584) Severidad: ALTA Fecha de publicación: 09/04/2026 Fecha de última actualización: 04/12/2026 Sáb, 05/12/2026 - 01:40",
+    "category": "Vulnerabilidad"
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "The State of Cybersecurity in the Age of AI",
+    "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "source": "The Hacker News",
+    "lang": "en",
+    "date": "2026-12-05T11:16:48.000Z",
+    "description": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
+    "category": "Vulnerabilidad"
+  },
+  {
+    "id": "aHR0cHM6Ly9jdmVmZW",
+    "title": "CVE-2026-144988 - TOTOLINK CA1200-PoE lighttpd Form_Login improper authentication",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144988",
+    "source": "CVE Feed",
+    "lang": "en",
+    "date": "2026-12-05T16:18:27.000Z",
+    "description": "CVE ID :CVE-2026-144988 Published : 2026年12月5日 16:18 | 43 分钟 ago Description :A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects the function Form_Login of the file /bin/lighttpd. The manipulation of the argument authCode leads to improper authentication. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used. Severity: 10.0 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
     "category": "Vulnerabilidad"
   },
   {
     "id": "aHR0cHM6Ly9oYWNrcm",
-    "title": "905,672 Characters Under Black Rectangles: Why a Qualified Signature Can’t Vouch for a GDPR Export",
-    "link": "https://hackread.com/905672-characters-qualified-signature-gdpr-export/",
+    "title": "Bronx Man Arrested in $6 Million Fake Coinbase Support Scam",
+    "link": "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
     "source": "HackRead",
     "lang": "en",
-    "date": "2026-11-26T10:46:47.000Z",
-    "description": "A signed GDPR export left 905,672 characters readable beneath black boxes, showing why a valid PDF signature cannot verify redactions or completeness.",
+    "date": "2026-12-05T00:30:35.000Z",
+    "description": "U.S. prosecutors charged a Bronx man in a fake Coinbase support scam that allegedly stole more than $6 million in crypto from over 50 Coinbase users.",
     "category": "General"
   },
   {
     "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-    "link": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
+    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
     "source": "The Hacker News",
     "lang": "en",
-    "date": "2026-11-26T10:57:55.000Z",
-    "description": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to know about. At Push Security, we measure this as breakthrough rate: The share of attacks that get past email security, web gateways, and safe browsing to reach the user. How an",
-    "category": "Phishing"
+    "date": "2026-12-05T11:04:59.000Z",
+    "description": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+    "category": "Vulnerabilidad"
   },
   {
     "id": "aHR0cHM6Ly9jdmVmZW",
-    "title": "CVE-2026-137411 - projectworlds Online Jewellery Shopping System Dashbord Search dashbord_model.php searchItem sql injection",
-    "link": "https://cvefeed.io/vuln/detail/CVE-2026-137411",
+    "title": "CVE-2026-144941 - Tenda AC5 Web Management cleartext storage",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144941",
     "source": "CVE Feed",
     "lang": "en",
-    "date": "2026-11-26T17:17:07.000Z",
-    "description": "CVE ID :CVE-2026-137411 Published : Nov. 26, 2026, 5:17 p.m. | 57 minutes ago Description :A vulnerability was found in projectworlds Online Jewellery Shopping System 1.0. Impacted is the function searchItem of the file application/models/dashbord_model.php of the component Dashbord Search. The manipulation of the argument q results in sql injection. It is possible to launch the attack remotely. The exploit has been made public and could be used. Severity: 7.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+    "date": "2026-12-05T16:18:27.000Z",
+    "description": "CVE ID :CVE-2026-144941 Published : 2026年12月5日 16:18 | 43 分钟 ago Description :A vulnerability was identified in Tenda AC5 03.03.14.11. This affects an unknown part of the component Web Management Interface. The manipulation of the argument http_passwd leads to cleartext storage of sensitive information. It is possible to initiate the attack remotely. Severity: 5.1 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
     "category": "Vulnerabilidad"
   },
   {
     "id": "aHR0cHM6Ly9oYWNrcm",
-    "title": "Hackers used Hugging Face’s AI site builder to create fake Microsoft login pages",
-    "link": "https://hackread.com/hackers-hugging-face-ai-site-builder-fake-microsoft-login-pages/",
+    "title": "How to Deploy a Healthcare Fax API Without Exposing Legacy Lines",
+    "link": "https://hackread.com/deploy-healthcare-fax-api-without-expose-legacy-lines/",
     "source": "HackRead",
     "lang": "en",
-    "date": "2026-11-26T09:28:59.000Z",
-    "description": "Researchers found 42 phishing pages on Hugging Face Spaces, 29 built via its DeepSite AI app. The pages impersonated Microsoft, PayPal and 26 other brands.",
-    "category": "Phishing"
+    "date": "2026-12-04T18:49:18.000Z",
+    "description": "Learn how to deploy a healthcare fax API without exposing legacy fax lines, from securing EHR connections and callbacks to planning a gradual cutover.",
+    "category": "General"
   },
   {
     "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-    "link": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
+    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+    "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
     "source": "The Hacker News",
     "lang": "en",
-    "date": "2026-11-26T10:57:25.000Z",
-    "description": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed. \"While we took immediate steps to contain the incident, the attacker gained access to some of our backend systems and accessed a",
+    "date": "2026-12-05T05:55:22.000Z",
+    "description": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
+    "category": "General"
+  },
+  {
+    "id": "aHR0cHM6Ly9jdmVmZW",
+    "title": "CVE-2026-143982 - WordPress Polylang plugin < 3.9.2 - Content Injection vulnerability",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-143982",
+    "source": "CVE Feed",
+    "lang": "en",
+    "date": "2026-12-05T16:18:26.000Z",
+    "description": "CVE ID :CVE-2026-143982 Published : 2026年12月5日 16:18 | 43 分钟 ago Description :Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WP SYNTEX Polylang polylang allows Code Injection.This issue affects Polylang: from n/a before 3.9.2. Severity: 5.3 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+    "category": "Vulnerabilidad"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuaW",
+    "title": "Boletín de vulnerabilidades",
+    "link": "https://www.incibe.es/node/710173",
+    "source": "INCIBE",
+    "lang": "es",
+    "date": "2026-12-04T16:20:01.000Z",
+    "description": "Boletín de vulnerabilidades Vulnerabilidades con productos recientemente documentados: No hay vulnerabilidades nuevas para los productos a los que está suscrito. Otras vulnerabilidades de los productos a los que usted está suscrito, y cuya información ha sido actualizada recientemente: Vulnerabilidad en fluent-bit v.3.7.2 (CVE-2025-29477) Severidad: MEDIA Fecha de publicación: 04/04/2025 Fecha de última actualización: 04/12/2026 Vulnerabilidad en fluent-bit v.3.7.2 (CVE-2025-29478) Severidad: MEDIA Fecha de publicación: 07/04/2025 Fecha de última actualización: 04/12/2026 Vie, 04/12/2026 - 17:20",
+    "category": "Vulnerabilidad"
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "source": "The Hacker News",
+    "lang": "en",
+    "date": "2026-12-05T05:51:09.000Z",
+    "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
+    "category": "Vulnerabilidad"
+  },
+  {
+    "id": "aHR0cHM6Ly9jdmVmZW",
+    "title": "CVE-2026-141087 - WordPress Mail Mint plugin < 1.32.2 - Cross Site Request Forgery (CSRF) vulnerability",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-141087",
+    "source": "CVE Feed",
+    "lang": "en",
+    "date": "2026-12-05T16:18:25.000Z",
+    "description": "CVE ID :CVE-2026-141087 Published : 2026年12月5日 16:18 | 43 分钟 ago Description :Cross-Site Request Forgery (CSRF) vulnerability in WPFunnels Team Mail Mint mail-mint allows Cross Site Request Forgery.This issue affects Mail Mint: from n/a before 1.32.2. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+    "category": "Vulnerabilidad"
+  },
+  {
+    "id": "aHR0cHM6Ly9oYWNrcm",
+    "title": "Woolworths Confirms Breach of Database With 14 Million Customer Records",
+    "link": "https://hackread.com/woolworths-database-breach-14m-customer-records/",
+    "source": "HackRead",
+    "lang": "en",
+    "date": "2026-12-04T15:45:17.000Z",
+    "description": "Woolworths confirms breach of a database holding about 14 million Australian customer and member records. The number affected is still being assessed.",
+    "category": "Brecha"
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+    "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+    "source": "The Hacker News",
+    "lang": "en",
+    "date": "2026-12-04T16:16:11.000Z",
+    "description": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
+    "category": "Malware"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuaW",
+    "title": "Un nuevo aviso de SCI",
+    "link": "https://www.incibe.es/node/710115",
+    "source": "INCIBE",
+    "lang": "es",
+    "date": "2026-12-04T10:24:25.000Z",
+    "description": "Un nuevo aviso de SCI Desbordamiento de búfer en productos de B&R Fecha04/12/2026 Importancia5 - Crítica Recursos Afectados mapp View: versiones anteriores a 6.8.2 (solo el componente de ingeniería de B&R Automation Studio; las aplicaciones compiladas no están afectadas). APROL: todas las versiones. PPC80, PPT50, PPC50, PPT80, PFT51, PFT50, PPT30 y Terminal OS: todas las versiones, únicamente el navegador Chromium. Descripción B&R ha publicado 1 vulnerabilidad de severidad crítica en varios de sus productos, cuya explotación podría provocar la divulgación de información sensible, una denegación de servicio o la ejecución de código arbitrario. Solución Actualizar mapp View a la versión 6.8.2 siguiendo el manual del producto. No es necesario actualizar las aplicaciones compiladas. Para el resto de productos, el fabricante tiene pendiente publicar correcciones. Mientras tanto, recomienda: En los equipos con Chromium afectado, acceder únicamente a sitios y recursos de confianza mediante HTTPS con certificados válidos, sin ignorar sus advertencias. Segmentar las redes industriales, restringir el acceso físico y lógico, minimizar la exposición a Internet y mantener los sistemas actualizados. Estas medidas reducen la exposición, pero no eliminan la vulnerabilidad. Consultar las próximas revisiones del boletín del fabricante. Detalle CVE-2026-111497: un desbordamiento de búfer en el decodificador Brotli podría corromper la memoria y permitir a un atacante remoto no autenticado acceder a información sensible, interrumpir el servicio o ejecutar código arbitrario. En mapp View, B&R no ha identificado una vía de explotación mediante el flujo normal de compilación; el escenario evaluado exige acceso privilegiado al equipo Windows de ingeniería. Vie, 04/12/2026 - 11:24",
+    "category": "Vulnerabilidad"
+  },
+  {
+    "id": "aHR0cHM6Ly9oYWNrcm",
+    "title": "Top 8 GEO Agencies for Sports & Fitness Brands Winning in AI Search",
+    "link": "https://hackread.com/top-geo-agencies-sports-fitness-brands-ai-search/",
+    "source": "HackRead",
+    "lang": "en",
+    "date": "2026-12-04T13:52:54.000Z",
+    "description": "Compare 8 GEO agencies for sports and fitness brands looking to improve AI search visibility through technical SEO, content, digital PR and ecommerce.",
+    "category": "General"
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "source": "The Hacker News",
+    "lang": "en",
+    "date": "2026-12-04T12:02:04.000Z",
+    "description": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
     "category": "Open Source"
   },
   {
-    "id": "aHR0cHM6Ly9jdmVmZW",
-    "title": "CVE-2026-137410 - liuwy-project zhglxt CommonController.java markdownUploadFile unrestricted upload",
-    "link": "https://cvefeed.io/vuln/detail/CVE-2026-137410",
-    "source": "CVE Feed",
-    "lang": "en",
-    "date": "2026-11-26T17:17:07.000Z",
-    "description": "CVE ID :CVE-2026-137410 Published : Nov. 26, 2026, 5:17 p.m. | 57 minutes ago Description :A vulnerability has been found in liuwy-project zhglxt up to 3fd4ad44458f87bdad0afa997ba29706488fa1ff. This issue affects the function markdownUploadFile of the file zhglxt-web/src/main/java/com/zhglxt/web/controller/common/CommonController.java. The manipulation of the argument editormd-image-file leads to unrestricted upload. It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used. This product is using a rolling release to provide continious delivery. Therefore, no version details for affected nor updated releases are available. Severity: 6.5 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-    "category": "Vulnerabilidad"
-  },
-  {
-    "id": "aHR0cHM6Ly9oYWNrcm",
-    "title": "1Password Says Hacker Copied Customer Account Data, Vaults Unaffected",
-    "link": "https://hackread.com/1password-attacker-copied-customer-account-data-vaults/",
-    "source": "HackRead",
-    "lang": "en",
-    "date": "2026-11-25T21:19:49.000Z",
-    "description": "1Password says an attacker copied names, emails and some recovery tokens after accessing a staff GitHub account. Customer vaults were left unaffected.",
-    "category": "Open Source"
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-    "link": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-    "source": "The Hacker News",
-    "lang": "en",
-    "date": "2026-11-26T07:02:34.000Z",
-    "description": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulnerable installation states",
-    "category": "Vulnerabilidad"
-  },
-  {
-    "id": "aHR0cHM6Ly9jdmVmZW",
-    "title": "CVE-2026-137409 - chuckfairy node-webcam FSWebcam FSWebcam.js generateSh os command injection",
-    "link": "https://cvefeed.io/vuln/detail/CVE-2026-137409",
-    "source": "CVE Feed",
-    "lang": "en",
-    "date": "2026-11-26T17:17:06.000Z",
-    "description": "CVE ID :CVE-2026-137409 Published : Nov. 26, 2026, 5:17 p.m. | 57 minutes ago Description :A flaw has been found in chuckfairy node-webcam up to 0.8.2. This vulnerability affects the function generateSh of the file src/webcams/FSWebcam.js of the component FSWebcam. Executing a manipulation can lead to os command injection. The attack may be performed from remote. The exploit has been published and may be used. The project was informed of the problem early through an issue report but has not responded yet. Severity: 7.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-    "category": "Vulnerabilidad"
-  },
-  {
-    "id": "aHR0cHM6Ly9oYWNrcm",
-    "title": "AI Can Write Code. Engineers Still Have to Decide What Ships",
-    "link": "https://hackread.com/ai-writes-code-engineers-decide-what-ships/",
-    "source": "HackRead",
-    "lang": "en",
-    "date": "2026-11-25T18:35:56.000Z",
-    "description": "Senior roles drove most of the rebound in software job postings. See why employers value engineers who can review, test, and verify AI-generated code.",
-    "category": "General"
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-    "link": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-    "source": "The Hacker News",
-    "lang": "en",
-    "date": "2026-11-26T06:44:46.000Z",
-    "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog, including five vulnerabilities impacting Mitel MiCollab that were disclosed last week. The Mitel MiCollab vulnerabilities are listed below - CVE-2026-133275 (CVSS score: 5.3) - An arbitrary file upload vulnerability in the Audio, Web and",
-    "category": "Vulnerabilidad"
-  },
-  {
-    "id": "aHR0cHM6Ly9jdmVmZW",
-    "title": "CVE-2026-137407 - Max Foundry Media Library Folders Plugin Block Direct Access media-library-plus.php mlfp_toggle_file_access authorization",
-    "link": "https://cvefeed.io/vuln/detail/CVE-2026-137407",
-    "source": "CVE Feed",
-    "lang": "en",
-    "date": "2026-11-26T17:17:06.000Z",
-    "description": "CVE ID :CVE-2026-137407 Published : Nov. 26, 2026, 5:17 p.m. | 57 minutes ago Description :A security vulnerability has been detected in Max Foundry Media Library Folders Plugin up to 8.4.3 on WordPress. Affected by this issue is the function mlfp_toggle_file_access of the file media-library-plus.php of the component Block Direct Access. Such manipulation of the argument file_id leads to missing authorization. The attack can be executed remotely. Upgrading to version 8.4.4 can resolve this issue. You should upgrade the affected component. Severity: 6.5 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-    "category": "Vulnerabilidad"
-  },
-  {
-    "id": "aHR0cHM6Ly9oYWNrcm",
-    "title": "FBI Helps Free Over 2,200 Trafficking Victims in Global Scam Crackdown",
-    "link": "https://hackread.com/fbi-helps-free-trafficking-victims-global-scam-crackdown/",
-    "source": "HackRead",
-    "lang": "en",
-    "date": "2026-11-25T17:22:40.000Z",
-    "description": "US prosecutors took action against over 800 defendants in more than 400 fraud cases. The FBI reported restraining nearly $17 billion in illicit funds.",
-    "category": "General"
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
-    "link": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
-    "source": "The Hacker News",
-    "lang": "en",
-    "date": "2026-11-26T03:48:52.000Z",
-    "description": "Cybersecurity researchers have discovered 13 malicious NuGet packages that are designed to target Windows .NET developers under the guise of a fake take-home job assessment. \"Most of the packages pose as WinUI 3 and WPF [Windows Presentation Foundation] button controls,\" Socket security researcher Kush Pandya said in a technical write-up. \"In the versions we analyzed, building or running a",
-    "category": "Malware"
-  },
-  {
-    "id": "aHR0cHM6Ly9naXRodW",
-    "title": "Git security vulnerabilities announced",
-    "link": "https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/",
+    "id": "aHR0cHM6Ly9ibG9nLm",
+    "title": "How do you build securely when AI is writing more of the code?",
+    "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
     "source": "GitHub Security Blog",
     "lang": "en",
-    "date": "2026-11-10T18:00:00.000Z",
-    "description": "Git is releasing updates addressing six security vulnerabilities affecting clones, reference handling, merges, binary patches, and imports. Here is what users need to know. The post Git security vulnerabilities announced appeared first on The GitHub Blog.",
-    "category": "Vulnerabilidad"
+    "date": "2026-12-02T18:30:34.000Z",
+    "description": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog.",
+    "category": "Open Source"
   },
   {
     "id": "aHR0cHM6Ly9oYWNrcm",
-    "title": "Open database exposed 2 billion credential records, including session tokens",
-    "link": "https://hackread.com/database-exposed-credential-records-session-tokens/",
+    "title": "Email Effort vs. Payback For New Online Stores",
+    "link": "https://hackread.com/email-effort-vs-payback-online-stores/",
     "source": "HackRead",
     "lang": "en",
-    "date": "2026-11-25T10:44:20.000Z",
-    "description": "Cybersecurity researcher Jeremiah Fowler found an open database with roughly 2 billion records, including passwords, browser cookies and session tokens. Access was restricted.",
-    "category": "Phishing"
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-    "link": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-    "source": "The Hacker News",
-    "lang": "en",
-    "date": "2026-11-25T12:48:54.000Z",
-    "description": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below - CVE-2026-120705 (CVSS score: 8.6) - An arbitrary file read vulnerability that could enable an attacker to access local text files readable by the GeoServer process or fetch",
-    "category": "Vulnerabilidad"
+    "date": "2026-12-03T22:05:37.000Z",
+    "description": "Set up email marketing for your new online store, from abandoned cart reminders and welcome emails to post-purchase follow-ups and subscriber signups.",
+    "category": "General"
   },
   {
     "id": "aHR0cHM6Ly91bmFhbG",
@@ -220,34 +250,24 @@
     "category": "Vulnerabilidad"
   },
   {
-    "id": "aHR0cHM6Ly9oYWNrcm",
-    "title": "Researchers Take Over Five US Treasury Subdomains for About $3 Each",
-    "link": "https://hackread.com/researchers-take-over-5-us-treasury-subdomains/",
-    "source": "HackRead",
-    "lang": "en",
-    "date": "2026-11-24T20:53:59.000Z",
-    "description": "Old DNS records let Intruder researchers take over five US Treasury subdomains via reassigned AWS IP addresses. No government data theft was reported.",
-    "category": "Cloud"
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
-    "link": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-    "source": "The Hacker News",
-    "lang": "en",
-    "date": "2026-11-25T12:30:08.000Z",
-    "description": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in \"unauthorized access to a limited subset of its systems,\" the bureau said on Tuesday. As a precaution, it has taken some systems offline. The bureau collects suspicious activity reports and other Bank Secrecy Act (BSA) filings from banks and other financial",
-    "category": "General"
-  },
-  {
-    "id": "aHR0cHM6Ly9naXRodW",
-    "title": "How bug bounty sharpens one researcher’s security skills",
-    "link": "https://github.blog/security/how-bug-bounty-sharpens-one-researchers-security-skills/",
+    "id": "aHR0cHM6Ly9ibG9nLm",
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
     "source": "GitHub Security Blog",
     "lang": "en",
-    "date": "2026-10-22T17:21:30.000Z",
-    "description": "As Cybersecurity Awareness Month continues, the GitHub Bug Bounty team spotlights @r31n, diving into their research approach, favorite bug classes, and advice for aspiring hackers. The post How bug bounty sharpens one researcher’s security skills appeared first on The GitHub Blog.",
+    "date": "2026-11-30T17:30:00.000Z",
+    "description": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
     "category": "Open Source"
+  },
+  {
+    "id": "aHR0cHM6Ly9oYWNrcm",
+    "title": "Hackers Target Europe’s Hospitality Sector with Lunex Stealer",
+    "link": "https://hackread.com/hackers-europe-hospitality-sector-lunex-stealer/",
+    "source": "HackRead",
+    "lang": "en",
+    "date": "2026-12-03T18:02:43.000Z",
+    "description": "Lunex Stealer targets European hospitality businesses with a Windows script to steal saved browser passwords and hijack active sessions on victim PCs.",
+    "category": "Malware"
   },
   {
     "id": "aHR0cHM6Ly91bmFhbG",
@@ -257,6 +277,26 @@
     "lang": "es",
     "date": "2026-10-22T13:37:07.000Z",
     "description": "Un fallo de alta severidad en el decodificador Brotli de Node.js puede provocar una escritura fuera de límites y acabar en ejecución remota de código al procesar datos manipulados. Node.js ya ha publicado versiones corregidas para las ramas soportadas: 22.23.4, 24.22.1 y 26.12.1. La última tanda de parches de seguridad de Node.js, publicada el 21 […] La entrada Node.js corrige un fallo en Brotli que abre la puerta a ejecución remota de código se publicó primero en Una Al Día.",
+    "category": "General"
+  },
+  {
+    "id": "aHR0cHM6Ly9ibG9nLm",
+    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "source": "GitHub Security Blog",
+    "lang": "en",
+    "date": "2026-11-30T16:00:00.000Z",
+    "description": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog.",
+    "category": "Vulnerabilidad"
+  },
+  {
+    "id": "aHR0cHM6Ly9oYWNrcm",
+    "title": "How Poor Account Isolation can Put Reseller Hosting Customers at Risk",
+    "link": "https://hackread.com/poor-account-isolation-reseller-hosting-customers-risk/",
+    "source": "HackRead",
+    "lang": "en",
+    "date": "2026-12-03T16:35:25.000Z",
+    "description": "See how poor account isolation puts Reseller Hosting customers at risk and how separate cPanel accounts help protect client sites from shared threats.",
     "category": "General"
   },
   {
@@ -270,14 +310,24 @@
     "category": "Vulnerabilidad"
   },
   {
-    "id": "aHR0cHM6Ly9naXRodW",
-    "title": "GitHub’s model for secret detection: Finding more secrets with less noise",
-    "link": "https://github.blog/ai-and-ml/githubs-model-for-secret-detection-finding-more-secrets-with-less-noise/",
+    "id": "aHR0cHM6Ly9ibG9nLm",
+    "title": "Art of play in the age of AI",
+    "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
     "source": "GitHub Security Blog",
     "lang": "en",
-    "date": "2026-10-13T17:56:33.000Z",
-    "description": "GitHub’s context-aware secret classifier improves detection quality, raises weighted acceptance by 11.5%, and reduces median scan execution time by 86%. The post GitHub’s model for secret detection: Finding more secrets with less noise appeared first on The GitHub Blog.",
+    "date": "2026-11-25T16:00:00.000Z",
+    "description": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog.",
     "category": "Open Source"
+  },
+  {
+    "id": "aHR0cHM6Ly9oYWNrcm",
+    "title": "Internet Society Foundation Awards $3.85 Million to Strengthen Cybersecurity Worldwide",
+    "link": "https://hackread.com/internet-society-foundation-awards-3-85-million-to-strengthen-cybersecurity-worldwide/",
+    "source": "HackRead",
+    "lang": "en",
+    "date": "2026-12-03T13:46:08.000Z",
+    "description": "Washington DC, United States, 3rd December 2026, CyberNewswire",
+    "category": "General"
   },
   {
     "id": "aHR0cHM6Ly91bmFhbG",
@@ -290,13 +340,23 @@
     "category": "General"
   },
   {
-    "id": "aHR0cHM6Ly9naXRodW",
-    "title": "How one bug bounty researcher chooses the features they investigate",
-    "link": "https://github.blog/security/how-one-bug-bounty-researcher-chooses-the-features-they-investigate/",
+    "id": "aHR0cHM6Ly9ibG9nLm",
+    "title": "How to choose the next safe step in application modernization",
+    "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
     "source": "GitHub Security Blog",
     "lang": "en",
-    "date": "2026-10-08T17:02:52.000Z",
-    "description": "As we kick off Cybersecurity Awareness Month, the GitHub Bug Bounty team spotlights @vaib25vicky, exploring their methodology, techniques, and experiences hacking on GitHub. The post How one bug bounty researcher chooses the features they investigate appeared first on The GitHub Blog.",
+    "date": "2026-11-25T15:00:00.000Z",
+    "description": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog.",
+    "category": "Open Source"
+  },
+  {
+    "id": "aHR0cHM6Ly9ibG9nLm",
+    "title": "These are the gifts developers will actually want",
+    "link": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+    "source": "GitHub Security Blog",
+    "lang": "en",
+    "date": "2026-11-24T16:00:00.000Z",
+    "description": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog.",
     "category": "Open Source"
   },
   {
@@ -320,16 +380,6 @@
     "category": "Vulnerabilidad"
   },
   {
-    "id": "aHR0cHM6Ly9naXRodW",
-    "title": "How we found 24 Android vulnerabilities using our open source AI security agent",
-    "link": "https://github.blog/security/how-we-found-24-android-vulnerabilities-using-our-open-source-ai-security-agent/",
-    "source": "GitHub Security Blog",
-    "lang": "en",
-    "date": "2026-09-28T19:00:00.000Z",
-    "description": "A look at the targeted AI taskflows behind these findings, the critical Android bugs they uncovered, and how to run the same open-source agent on your own app. The post How we found 24 Android vulnerabilities using our open source AI security agent appeared first on The GitHub Blog.",
-    "category": "Vulnerabilidad"
-  },
-  {
     "id": "aHR0cHM6Ly91bmFhbG",
     "title": "Una vulnerabilidad crítica en Rejetto HFS permite falsificar sesiones de administrador y ejecutar código",
     "link": "https://unaaldia.hispasec.com/una-vulnerabilidad-critica-en-rejetto-hfs-permite-falsificar-sesiones-de-administrador-y-ejecutar-codigo/?utm_source=rss&utm_medium=rss&utm_campaign=una-vulnerabilidad-critica-en-rejetto-hfs-permite-falsificar-sesiones-de-administrador-y-ejecutar-codigo",
@@ -348,15 +398,5 @@
     "date": "2026-10-02T11:17:52.000Z",
     "description": "Un proof of concept llamado BrokenPipe muestra cómo un usuario estándar en Windows puede elevar permisos hasta NT AUTHORITY\\SYSTEM a través de Steam Client Service, sin contraseña de administrador ni aviso de UAC. Es una escalada local, no remota, y por ahora no consta CVE público ni una corrección verificada específica para este caso. Un […] La entrada Un fallo en Steam para Windows permite escalar privilegios a SYSTEM sin UAC se publicó primero en Una Al Día.",
     "category": "General"
-  },
-  {
-    "id": "aHR0cHM6Ly9naXRodW",
-    "title": "AI-powered fuzzing with the GitHub Security Lab Taskflow Agent",
-    "link": "https://github.blog/security/application-security/ai-powered-fuzzing-with-the-github-security-lab-taskflow-agent/",
-    "source": "GitHub Security Blog",
-    "lang": "en",
-    "date": "2026-09-24T18:26:12.000Z",
-    "description": "In this blog post, I explain how to use the new fuzzing taskflow based on the GitHub Security Lab Taskflow Agent AI framework. The post AI-powered fuzzing with the GitHub Security Lab Taskflow Agent appeared first on The GitHub Blog.",
-    "category": "Open Source"
   }
 ]
